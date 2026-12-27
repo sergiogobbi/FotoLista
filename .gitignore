@@ -1,0 +1,12 @@
+# Binarios compilados
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Temporales
+*.tmp
+.DS_Store
+Thumbs.db
